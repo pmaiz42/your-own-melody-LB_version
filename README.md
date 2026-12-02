@@ -1,18 +1,13 @@
 # Your Own Melody
 
-## Explication d’une personnalisation faite à partir du prototype de l’équipe
+**Personnalisation de Lupe Bosshard**
 
-**Personnalisation 09 de Lupe Bosshard, 22 novembre 2026**
-
-Le fichier d’origine s’appelle `your_own_melody_personnalisation09_LB_22nov2026.html`.
 
 [Code commenté de la personnalisation](index.html) · [Dépôt du prototype hackademIA](https://github.com/pmaiz42/your-own-melody-hackathon)
 
 ## Un mot pour l’équipe
 
-Your Own Melody est un prototype créé par notre équipe pendant le hackademIA (Université de Genève, 2026), dans le cadre du cours Open Science. Il pose quelques questions, puis compose un prompt sur mesure pour que l’IA de son choix accompagne le travail de chacun selon son rythme et ses préférences.
-
-Cette version est une personnalisation du prototype réalisée sans écrire de code, en donnant le fichier à une IA et en lui demandant les changements souhaités.
+Cette version est une personnalisation du prototype  du mm nom crée dans le cadre du cours de Open Science, il a été réalisée sans écrire de code, en donnant le fichier à une IA et en lui demandant les changements souhaités.
 
 Ce document décrit la version personnalisée page par page. Il décrit aussi les éléments qui viennent du prototype de l’équipe, puisqu’ils en font partie.
 
