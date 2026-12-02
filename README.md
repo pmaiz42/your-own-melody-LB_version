@@ -387,4 +387,4 @@ Le fichier `index.html` réunit les écrans, les styles et les fonctions du prot
 
 ## Crédits
 
-Le texte et les treize captures de la personnalisation proviennent du document `description_your_own_melody_personnalisation09_LB_22nov2026.docx` de **Lupe Bosshard**. Les passages **Depuis hackademIA** s’appuient sur les deux versions du code. [Code du prototype de l’équipe](https://github.com/pmaiz42/your-own-melody-hackathon/blob/main/index.html)
+Le texte et les treize captures de la personnalisation proviennent du document `description_your_own_melody_personnalisation09_LB_22nov2026.docx` de **Lupe Bosshard**. Les passages **Depuis hackademIA** s’appuient sur les deux versions du code. [Code du prototype de l’équipe](https://github.com/pmaiz42/your-own-melody-hackathon)
