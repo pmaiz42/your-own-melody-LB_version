@@ -1,4 +1,4 @@
-# Your Own Melody
+# Your Own Melody - Version LP
 
 **Personnalisation de Lupe Bosshard**
 
@@ -6,7 +6,7 @@
 [<video src="https://github.com/user-attachments/assets/31d201e1-636a-4d46-8636-ab9d270c476a" controls></video>
 ](https://github.com/user-attachments/assets/31d201e1-636a-4d46-8636-ab9d270c476a)
 
-[Code commenté de la personnalisation](index.html) · [Dépôt du prototype hackademIA](https://github.com/pmaiz42/your-own-melody-hackathon)
+[Essayer le prototype en ligne](https://your-own-melody.jauntyhatch2.chatgpt.site/personnalisation) · [Code commenté de la personnalisation](index.html) · [Dépôt du prototype hackademIA](https://github.com/pmaiz42/your-own-melody-hackathon)
 
 ## Un mot pour l’équipe
 
