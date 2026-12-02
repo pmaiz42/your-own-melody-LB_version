@@ -1,16 +1,18 @@
-# Your Own Melody - Version LP
+# Your Own Melody
 
-**Personnalisation de Lupe Bosshard**
+## Explication d’une personnalisation faite à partir du prototype de l’équipe
 
+**Personnalisation 09 de Lupe Bosshard, 22 novembre 2026**
 
-[<video src="https://github.com/user-attachments/assets/31d201e1-636a-4d46-8636-ab9d270c476a" controls></video>
-](https://github.com/user-attachments/assets/31d201e1-636a-4d46-8636-ab9d270c476a)
+Le fichier d’origine s’appelle `your_own_melody_personnalisation09_LB_22nov2026.html`.
 
-[Essayer le prototype en ligne](https://your-own-melody.jauntyhatch2.chatgpt.site/personnalisation) · [Code commenté de la personnalisation](index.html) · [Dépôt du prototype hackademIA](https://github.com/pmaiz42/your-own-melody-hackathon)
+[Code commenté de la personnalisation](index.html) · [Dépôt du prototype hackademIA](https://github.com/pmaiz42/your-own-melody-hackathon)
 
 ## Un mot pour l’équipe
 
-Cette version est une personnalisation du prototype  du mm nom crée dans le cadre du cours de Open Science, il a été réalisée sans écrire de code, en donnant le fichier à une IA et en lui demandant les changements souhaités.
+Your Own Melody est un prototype créé par notre équipe pendant le hackademIA (Université de Genève, 2026), dans le cadre du cours Open Science. Il pose quelques questions, puis compose un prompt sur mesure pour que l’IA de son choix accompagne le travail de chacun selon son rythme et ses préférences.
+
+Cette version est une personnalisation du prototype réalisée sans écrire de code, en donnant le fichier à une IA et en lui demandant les changements souhaités.
 
 Ce document décrit la version personnalisée page par page. Il décrit aussi les éléments qui viennent du prototype de l’équipe, puisqu’ils en font partie.
 
@@ -387,4 +389,4 @@ Le fichier `index.html` réunit les écrans, les styles et les fonctions du prot
 
 ## Crédits
 
-Le texte et les treize captures de la personnalisation proviennent du document `description_your_own_melody_personnalisation09_LB_22nov2026.docx` de **Lupe Bosshard**. Les passages **Depuis hackademIA** s’appuient sur les deux versions du code. [Code du prototype de l’équipe](https://github.com/pmaiz42/your-own-melody-hackathon)
+Le texte et les treize captures de la personnalisation proviennent du document `description_your_own_melody_personnalisation09_LB_22nov2026.docx` de **Lupe Bosshard**. Les passages **Depuis hackademIA** s’appuient sur les deux versions du code. [Code du prototype de l’équipe](https://github.com/pmaiz42/your-own-melody-hackathon/blob/main/index.html)
