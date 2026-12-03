@@ -2,7 +2,6 @@
 
 ## Explication d’une personnalisation faite à partir du prototype de l’équipe
 
-**Personnalisation 09 de Lupe Bosshard, 22 novembre 2026**
 
 https://github.com/user-attachments/assets/31d201e1-636a-4d46-8636-ab9d270c476a
 
