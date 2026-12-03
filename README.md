@@ -4,10 +4,10 @@
 
 **Personnalisation 09 de Lupe Bosshard, 22 novembre 2026**
 
-Le fichier d’origine s’appelle `your_own_melody_personnalisation09_LB_22nov2026.html`.
+https://github.com/user-attachments/assets/31d201e1-636a-4d46-8636-ab9d270c476a
 
-[Code commenté de la personnalisation](index.html) · [Dépôt du prototype hackademIA](https://github.com/pmaiz42/your-own-melody-hackathon)
 
+[Essayer le prototype en ligne](https://your-own-melody.jauntyhatch2.chatgpt.site/personnalisation) · [Code commenté de la personnalisation](index.html) · [Dépôt du prototype hackademIA](https://github.com/pmaiz42/your-own-melody-hackathon)
 ## Un mot pour l’équipe
 
 Your Own Melody est un prototype créé par notre équipe pendant le hackademIA (Université de Genève, 2026), dans le cadre du cours Open Science. Il pose quelques questions, puis compose un prompt sur mesure pour que l’IA de son choix accompagne le travail de chacun selon son rythme et ses préférences.
